@@ -1,0 +1,32 @@
+{
+    "amountPaid": 100,
+    "currency": "USD",
+    "date": "2026-12-14",
+    "discountPercent": 10,
+    "dueDate": "2026-12-28",
+    "from": {
+        "address": "Your street, City",
+        "email": "you@example.com",
+        "name": "Your Name / Business"
+    },
+    "items": [
+        {
+            "description": "Website design",
+            "quantity": 1,
+            "unitPrice": 300
+        },
+        {
+            "description": "Extra revision (per hour)",
+            "quantity": 2.5,
+            "unitPrice": 40
+        }
+    ],
+    "notes": "Thank you for your business. Payment by bank transfer, please.",
+    "number": "INV-2026-001",
+    "shipping": 0,
+    "taxPercent": 5,
+    "to": {
+        "email": "client@example.com",
+        "name": "Client Name"
+    }
+}

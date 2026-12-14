@@ -1,0 +1,27 @@
+{
+    "bin": {
+        "invoice-generator": "src/cli.js"
+    },
+    "description": "Generate a clean, print-ready HTML or text invoice from a JSON file. Discount, tax, shipping and balance due calculated for you. Zero dependencies, works offline.",
+    "engines": {
+        "node": ">=18"
+    },
+    "keywords": [
+        "invoice",
+        "invoice-generator",
+        "billing",
+        "freelancer",
+        "small-business",
+        "cli",
+        "nodejs",
+        "javascript"
+    ],
+    "license": "MIT",
+    "main": "src/invoice.js",
+    "name": "invoice-generator",
+    "scripts": {
+        "start": "node src/cli.js examples/invoice.json",
+        "test": "node --test"
+    },
+    "version": "1.0.0"
+}
